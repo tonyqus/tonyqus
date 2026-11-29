@@ -21,8 +21,8 @@
 - NPOI has reached 129M downloads (Nuget Global Ranking: 282)
 - Hold Shanghai .NET user group bi-weekly meetup for about 2 years
 - Recover the Online Booking system project for Porsche Experience Center Shanghai from failure and made the system the most user-friendly system of the 5 Porche experience centers worldwide.
-- Got 17000+ Likes and 3000+ followers on Zhihu (Chinese Quora)
-- Got 200 followers and 50 substribors on Medium
+- Got 17300+ Likes and 3100+ followers on Zhihu (Chinese Quora)
+- Got 180 followers and 50 email subscribers on Medium
 
 ### Primary Maintainer of Open Source Projects
 - [NPOI](https://github.com/nissl-lab/npoi/) [![NuGet](https://img.shields.io/nuget/dt/npoi)](https://www.nuget.org/packages/NPOI)&nbsp; <img alt="Stars" src="https://img.shields.io/github/stars/nissl-lab/npoi?style=flat-square&labelColor=343b41"/>
