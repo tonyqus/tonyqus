@@ -18,7 +18,7 @@
 - Translated 4 technical books into Chinese Simplified
 - Microsoft MVP - Developer technology category from 2014-2017
 - Most popular open-source .NET project in the Microsoft community in China 
-- NPOI has reached 129M downloads (Nuget Global Ranking: 282)
+- NPOI has reached 130M downloads (Nuget Global Ranking: 282)
 - Hold Shanghai .NET user group bi-weekly meetup for about 2 years
 - Recover the Online Booking system project for Porsche Experience Center Shanghai from failure and made the system the most user-friendly system of the 5 Porche experience centers worldwide.
 - Got 17300+ Likes and 3100+ followers on Zhihu (Chinese Quora)
