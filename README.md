@@ -10,7 +10,6 @@
 
 ## Recent Topic
 - Learning Español
-- Learning finance and investment
 - Promote F# and Deedle
 - Deep Investigate on Otis China
   
