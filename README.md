@@ -9,7 +9,7 @@
 - 📫 You can reach me at [![Gmail](https://img.shields.io/badge/-tonyqus@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:tonyqus@gmail.com)
 
 ## Recent Topic
-- Learning Español
+- Learn Español
 - Promote F# and Deedle
 - Deep Investigate on Otis China
   
