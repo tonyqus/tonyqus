@@ -2,7 +2,7 @@
 
 ### About Me
 
-- 👨‍💻 .NET Veteran for 15+ years
+- 👨‍💻 .NET Veteran for 20+ years
 - 💻 AI-Enabled Full Stack developer & project manager
 - 😄 Father and Husband
 - 🤵 Pronouns: He/Him
