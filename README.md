@@ -12,6 +12,7 @@
 - Learn Español
 - Promote F# and Deedle
 - Deep Investigate on Otis China
+- Assist MiniPDF to join Apache Incubator
   
 ### Achievements 
 - Translated 4 technical books into Chinese Simplified
