@@ -9,8 +9,7 @@
 - 📫 You can reach me at [![Gmail](https://img.shields.io/badge/-tonyqus@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:tonyqus@gmail.com)
 
 ## Recent Topic
-- Deep Investigate on Otis China
-- Assist MiniPDF to join Apache Incubator
+- [Deep Investigate on Otis China](https://github.com/tonyqus/otis-china-investigation)
 - Use AI as a law assistant to win a lawsuit in China
   
 ### Achievements 
