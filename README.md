@@ -13,7 +13,7 @@
 - Use AI as a law assistant to win a lawsuit in China
   
 ### Achievements 
-- Translated 4 technical books into Chinese Simplified
+- Translated [4 technical books](https://github.com/tonyqus/tonyqus/issues/2) into Chinese Simplified
 - Microsoft MVP - Developer technology category from 2014-2017
 - Most popular open-source .NET project in the Microsoft community in China 
 - NPOI has reached 130M downloads (Nuget Global Ranking: 282)
