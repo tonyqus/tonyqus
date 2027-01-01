@@ -14,7 +14,7 @@
   
 ### Achievements 
 - Translated [4 technical books](https://github.com/tonyqus/tonyqus/issues/2) into Chinese Simplified
-- Microsoft MVP - Developer technology category from 2014-2017
+- [Microsoft MVP](https://github.com/tonyqus/tonyqus/issues/3) - Developer technology category from 2014-2016
 - Most popular open-source .NET project in the Microsoft community in China 
 - NPOI has reached 130M downloads (Nuget Global Ranking: 282)
 - NPOI got #1 Repo of the Day on Github Trending on May 20, 2025 
